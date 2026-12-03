@@ -2,22 +2,22 @@ import { Link } from "@/types";
 
 const links: Link[] = [
   {
-    title: 'Home',
+    title: '首页',
     href: '/',
     thumbnail: '/assets/nav-link-previews/landing.png'
   },
   {
-    title: 'About',
+    title: '关于我',
     href: '/#about',
     thumbnail: '/assets/nav-link-previews/about.png'
   },
   {
-    title: 'Skills',
+    title: '技能',
     href: '/#skills',
     thumbnail: '/assets/nav-link-previews/skills.png'
   },
   {
-    title: 'Projects',
+    title: '项目',
     href: '/#projects',
     thumbnail: '/assets/nav-link-previews/projects.png'
   },
@@ -32,12 +32,12 @@ const links: Link[] = [
   //   thumbnail: '/assets/nav-link-previews/testimonials.png'
   // },
   {
-    title: 'Blogs',
+    title: '博客',
     href: '/blogs',
     thumbnail: '/assets/nav-link-previews/blog.png',
   },
   {
-    title: 'Contact',
+    title: '联系我',
     href: '/#contact',
     thumbnail: '/assets/nav-link-previews/contact.png'
   }

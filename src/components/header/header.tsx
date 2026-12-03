@@ -65,7 +65,6 @@ const Header = ({ loader, githubStars }: HeaderProps) => {
             <OnlineUsers />
           </div>
         )}
-        {githubStars}
         <Button
           variant={"ghost"}
           onClick={() => setIsActive(!isActive)}
@@ -81,10 +80,10 @@ const Header = ({ loader, githubStars }: HeaderProps) => {
               variants={opacity}
               animate={!isActive ? "open" : "closed"}
             >
-              Menu
+              菜单
             </motion.p>
             <motion.p variants={opacity} animate={isActive ? "open" : "closed"}>
-              Close
+              关闭
             </motion.p>
           </div>
           <div

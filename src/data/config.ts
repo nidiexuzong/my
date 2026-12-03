@@ -1,12 +1,12 @@
 const config = {
-  title: "Naresh Khatri | Full-Stack Developer",
+  title: "徐 梓恒 | Full-Stack Developer",
   description: {
-    long: "Naresh Khatri, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
+    long: "徐 梓恒, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
     short:
-      "Discover the portfolio of Naresh, a full-stack developer creating interactive web experiences and innovative projects.",
+      "Discover the portfolio of 徐 梓恒, a full-stack developer creating interactive web experiences and innovative projects.",
   },
   keywords: [
-    "Naresh",
+    "徐 梓恒",
     "portfolio",
     "full-stack developer",
     "creative technologist",
@@ -25,7 +25,7 @@ const config = {
     "Next.js",
     "Framer Motion",
   ],
-  author: "Naresh Khatri",
+  author: "徐 梓恒",
   // hero line; reused as Person.description + llms.txt summary
   tagline: "A Full Stack Web Developer",
   email: "naresh.khatri2345@gmail.com",

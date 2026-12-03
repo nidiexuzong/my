@@ -50,7 +50,7 @@ const HeroSection = () => {
                     "cursor-default sm:text-xl md:text-xl whitespace-nowrap bg-clip-text "
                   )}
                 >
-                  Hi, I am
+                  你好，我是
                   <br className="md:hidden" />
                 </p>
               </Blur>
@@ -65,9 +65,7 @@ const HeroSection = () => {
                         "cursor-default text-edge-outline font-display "
                       )}
                     >
-                      {config.author.split(" ")[0]}
-                      <br className="md:block hiidden" />
-                      {config.author.split(" ")[1]}
+                      {config.author}
                     </h1>
                   </TooltipTrigger>
                   <TooltipContent
@@ -101,7 +99,7 @@ const HeroSection = () => {
                 <Box animate={!isLoading} delay={2}>
                   <Button className="flex items-center gap-2 w-full">
                     <File size={24} />
-                    <p>Resume</p>
+                    <p>个人简历</p>
                   </Button>
                 </Box>
               </Link>
@@ -118,7 +116,7 @@ const HeroSection = () => {
                     </Link>
                   </TooltipTrigger>
                   <TooltipContent side="bottom">
-                    <p>pls 🥹 🙏</p>
+                    <p>求你啦 🥹 🙏</p>
                   </TooltipContent>
                 </Tooltip>
                 <div className="flex items-center h-full gap-2">
