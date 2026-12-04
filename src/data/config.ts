@@ -1,5 +1,5 @@
 const config = {
-  title: "徐梓恒 | Full-Stack Developer",
+  title: "徐梓恒 | 个人作品集",
   description: {
     long: "徐梓恒, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
     short:

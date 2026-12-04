@@ -66,10 +66,8 @@ const personJsonLd = {
   url: config.site,
   description: config.tagline,
   sameAs: [
-    config.social.github,
-    config.social.linkedin,
-    config.social.twitter,
-    config.social.instagram,
+    config.social.bilibili,
+    config.social.douyin,
   ],
 };
 

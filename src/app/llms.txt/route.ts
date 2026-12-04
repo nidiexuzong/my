@@ -43,12 +43,10 @@ export function GET() {
     "",
     "## Contact",
     "",
-    `- Email: ${config.email.replace("@", "(at)")}`,
+    `- Email: ${config.email}`,
     `- Contact form: ${config.site}/#contact`,
-    `- GitHub: ${config.social.github}`,
-    `- LinkedIn: ${config.social.linkedin}`,
-    `- X: ${config.social.twitter}`,
-    `- Instagram: ${config.social.instagram}`,
+    `- Bilibili: ${config.social.bilibili}`,
+    `- Douyin: ${config.social.douyin}`,
     "",
   ].join("\n");
 
