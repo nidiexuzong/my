@@ -31,7 +31,7 @@ const ContactSection = () => {
                 href={`mailto:${config.email}`}
                 className="text-gray-200 cursor-can-hover rounded-lg"
               >
-                {config.email.replace(/@/g, "(at)")}
+                {config.email}
               </a>{" "}
               或在此填写联系信息。
             </CardDescription>

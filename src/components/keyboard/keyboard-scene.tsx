@@ -33,7 +33,9 @@ export default function KeyboardScene({ maxDpr }: { maxDpr: number }) {
   const [section, setSection] = useState<KeyboardSection>("hero");
   const [selected, setSelected] = useState<KeyboardSkill | null>(null);
   const playSound = useKeyboardSounds();
-  const scene = useMemo(() => createKeyboardScene(Object.values(SKILLS).map((skill) => ({
+  const featuredSkills = ["photoshop", "premiere", "jianying", "davinci", "word", "powerpoint", "excel"];
+  const scene = useMemo(() => createKeyboardScene(Object.values(SKILLS).filter((skill) => featuredSkills.includes(skill.name)).map((skill) => ({
+    // Icons are self-hosted SVGs to avoid flaky third-party texture requests.
     ...skill, icon: skill.keyboardIcon ?? skill.icon,
   }))), []);
   const { settings: graphics, markActive } = useAdaptiveGraphics(ready && !isLoading);

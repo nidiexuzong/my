@@ -1,25 +1,24 @@
-import React from "react";
-import { getBlogPosts } from "@/lib/mdx";
-import BlogListClient from "./blog-list-client";
+import Image from "next/image";
 
 export const metadata = {
-  title: "Blog | Portfolio",
-  description: "Thoughts, tutorials, and updates.",
+  title: "个人简历 | 徐梓恒",
+  description: "徐梓恒的个人简历。",
 };
 
 export default function BlogPage() {
-  const posts = getBlogPosts()
-    .sort((a, b) => {
-      if (new Date(a.metadata.publishedAt) > new Date(b.metadata.publishedAt)) {
-        return -1;
-      }
-      return 1;
-    })
-    .map((post) => ({
-      slug: post.slug,
-      metadata: post.metadata,
-      wordCount: post.content.trim().split(/\s+/).length,
-    }));
-
-  return <BlogListClient posts={posts} />;
+  return (
+    <main className="min-h-screen px-4 py-24 sm:px-6 md:py-28">
+      <div className="mx-auto w-full max-w-5xl">
+        <Image
+          src="/xujianli.webp"
+          alt="徐梓恒个人简历"
+          width={1240}
+          height={1754}
+          priority
+          className="h-auto w-full rounded-lg shadow-xl"
+          sizes="(max-width: 768px) 100vw, 1024px"
+        />
+      </div>
+    </main>
+  );
 }

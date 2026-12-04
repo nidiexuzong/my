@@ -1,11 +1,10 @@
-import ResumeView from "./resume-view";
+import { redirect } from "next/navigation";
 
 export const metadata = {
-  title: "Résumé | 徐 梓恒",
-  description:
-    "Résumé of 徐 梓恒 — Senior Full-Stack Engineer. View online or download the PDF.",
+  title: "博客 | 徐梓恒",
+  description: "文章、教程与近况。",
 };
 
 export default function ResumePage() {
-  return <ResumeView />;
+  redirect("/blogs");
 }

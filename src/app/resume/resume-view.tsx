@@ -60,7 +60,7 @@ export default function ResumeView() {
         >
           <ResumeDoodle
             src={`${RESUME_PATH}#toolbar=0&navpanes=0&view=FitH`}
-            title="徐 梓恒 — Résumé"
+            title="徐梓恒 — Résumé"
           />
         </motion.div>
       </div>

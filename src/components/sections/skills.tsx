@@ -15,6 +15,7 @@ import { useSceneStatus } from "@/lib/scene-health";
  * Reduced motion, unavailable WebGL and scene failures keep the grid visible.
  */
 const SkillsSection = () => {
+  const featuredSkills = ["photoshop", "premiere", "jianying", "davinci", "word", "powerpoint", "excel"];
   const { disable3D, ready } = usePerfProfile();
   const sceneStatus = useSceneStatus();
   const showGrid = !ready || disable3D || sceneStatus !== "ready";
@@ -34,11 +35,11 @@ const SkillsSection = () => {
       <SectionHeader
         id="skills"
         title="技术栈"
-        desc={showGrid ? "我使用的开发工具" : "（提示：按下任意按键）"}
+        desc={showGrid ? "我使用的软件" : "（提示：按下任意按键）"}
         className={showGrid ? "static mb-14" : undefined}
       />
       <ul className={showGrid ? "mx-auto grid w-full max-w-5xl grid-cols-2 gap-3 px-4 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 lg:grid-cols-5" : "sr-only"}>
-        {Object.values(SKILLS).map((skill) => (
+        {Object.values(SKILLS).filter((skill) => featuredSkills.includes(skill.name)).map((skill) => (
           <li
             key={skill.name}
             style={{ "--skill": skill.color } as CSSProperties}

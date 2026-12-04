@@ -3,30 +3,25 @@
 import { useInView } from "motion/react";
 import React, { useRef } from "react";
 import { Button } from "../ui/button";
-import { SiGithub, SiInstagram, SiLinkedin, SiX } from "react-icons/si";
+import { SiBilibili, SiTiktok, SiWechat } from "react-icons/si";
 import { config } from "@/data/config";
 import Link from "next/link";
 
 const BUTTONS = [
   {
-    name: "Github",
-    href: config.social.github,
-    icon: <SiGithub size={"24"} color={"#fff"} />,
+    name: "微信",
+    href: `weixin://dl/chat?${config.social.wechat}`,
+    icon: <SiWechat size={"24"} color={"#fff"} />,
   },
   {
-    name: "LinkedIn",
-    href: config.social.linkedin,
-    icon: <SiLinkedin size={"24"} color={"#fff"} />,
+    name: "哔哩哔哩",
+    href: config.social.bilibili,
+    icon: <SiBilibili size={"24"} color={"#fff"} />,
   },
   {
-    name: "Twitter",
-    href: config.social.twitter,
-    icon: <SiX size={"24"} color={"#fff"} />,
-  },
-  {
-    name: "Instagram",
-    href: config.social.instagram,
-    icon: <SiInstagram size={"24"} color={"#fff"} />,
+    name: "抖音",
+    href: config.social.douyin,
+    icon: <SiTiktok size={"24"} color={"#fff"} />,
   },
 ];
 

@@ -7,8 +7,8 @@ const links: Link[] = [
     thumbnail: '/assets/nav-link-previews/landing.png'
   },
   {
-    title: '关于我',
-    href: '/#about',
+    title: '个人简历',
+    href: '/blogs',
     thumbnail: '/assets/nav-link-previews/about.png'
   },
   {
@@ -31,11 +31,6 @@ const links: Link[] = [
   //   href: '/testimonials',
   //   thumbnail: '/assets/nav-link-previews/testimonials.png'
   // },
-  {
-    title: '博客',
-    href: '/blogs',
-    thumbnail: '/assets/nav-link-previews/blog.png',
-  },
   {
     title: '联系我',
     href: '/#contact',

@@ -1,12 +1,12 @@
 const config = {
-  title: "徐 梓恒 | Full-Stack Developer",
+  title: "徐梓恒 | Full-Stack Developer",
   description: {
-    long: "徐 梓恒, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
+    long: "徐梓恒, a full stack web developer. Projects include StoreKit, unottr, Coding Ducks, Gumbalup, PeakPosts and Kanbi.",
     short:
-      "Discover the portfolio of 徐 梓恒, a full-stack developer creating interactive web experiences and innovative projects.",
+      "Discover the portfolio of 徐梓恒, a full-stack developer creating interactive web experiences and innovative projects.",
   },
   keywords: [
-    "徐 梓恒",
+    "徐梓恒",
     "portfolio",
     "full-stack developer",
     "creative technologist",
@@ -25,10 +25,10 @@ const config = {
     "Next.js",
     "Framer Motion",
   ],
-  author: "徐 梓恒",
+  author: "徐梓恒",
   // hero line; reused as Person.description + llms.txt summary
-  tagline: "A Full Stack Web Developer",
-  email: "naresh.khatri2345@gmail.com",
+  tagline: "欢迎收看我的个人作品集",
+  email: "3413455521@qq.com",
   site: "https://nareshkhatri.dev",
 
   // for github stars button
@@ -40,11 +40,13 @@ const config = {
   },
   portfoliosHere: "https://portfolios.here/naresh-khatri",
   social: {
-    twitter: "https://x.com/nothotchaddi",
-    linkedin: "https://www.linkedin.com/in/naresh-khatri/",
+    wechat: "x3413455521",
+    bilibili: "https://space.bilibili.com/262474626",
+    douyin: "https://v.douyin.com/Opg_8kdjh6s",
     instagram: "https://www.instagram.com/hotchaddi",
     facebook: "https://www.facebook.com/HotChaddi/",
     github: "https://github.com/Naresh-Khatri",
   },
 };
 export { config };
+

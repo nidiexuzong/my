@@ -1,6 +1,13 @@
 // thoda zada ts ho gya idhar
 // order = keycap layout, 6 per row
 export enum SkillNames {
+  PHOTOSHOP = "photoshop",
+  PREMIERE = "premiere",
+  JIANYING = "jianying",
+  WORD = "word",
+  POWERPOINT = "powerpoint",
+  EXCEL = "excel",
+  DAVINCI = "davinci",
   JS = "js",
   TS = "ts",
   REACT = "react",
@@ -41,6 +48,13 @@ export type Skill = {
   shortcut?: string;
 };
 export const SKILLS: Record<SkillNames, Skill> = {
+  [SkillNames.PHOTOSHOP]: { id: 25, name: "photoshop", label: "PS", shortDescription: "Photoshop 图像处理", color: "#31a8ff", icon: "/assets/keyboard/software-icons/photoshop.png", keyboardIcon: "/assets/keyboard/software-icons/photoshop.png", keyboardColor: "#153b59" },
+  [SkillNames.PREMIERE]: { id: 26, name: "premiere", label: "PR", shortDescription: "Premiere 视频剪辑", color: "#9999ff", icon: "/assets/keyboard/software-icons/premiere.png", keyboardIcon: "/assets/keyboard/software-icons/premiere.png", keyboardColor: "#30295c" },
+  [SkillNames.JIANYING]: { id: 27, name: "jianying", label: "剪映", shortDescription: "剪映视频创作", color: "#ffffff", icon: "/assets/keyboard/software-icons/jianying.png", keyboardIcon: "/assets/keyboard/software-icons/jianying.png", keyboardColor: "#252525" },
+  [SkillNames.WORD]: { id: 28, name: "word", label: "Word", shortDescription: "Microsoft Word 文档编辑", color: "#2b579a", icon: "/assets/keyboard/software-icons/word.png", keyboardIcon: "/assets/keyboard/software-icons/word.png", keyboardColor: "#17457c" },
+  [SkillNames.POWERPOINT]: { id: 29, name: "powerpoint", label: "PPT", shortDescription: "Microsoft PowerPoint 演示文稿", color: "#d24726", icon: "/assets/keyboard/software-icons/powerpoint.png", keyboardIcon: "/assets/keyboard/software-icons/powerpoint.png", keyboardColor: "#9c321b" },
+  [SkillNames.EXCEL]: { id: 30, name: "excel", label: "Excel", shortDescription: "Microsoft Excel 表格处理", color: "#217346", icon: "/assets/keyboard/software-icons/excel.png", keyboardIcon: "/assets/keyboard/software-icons/excel.png", keyboardColor: "#14532d" },
+  [SkillNames.DAVINCI]: { id: 31, name: "davinci", label: "达芬奇", shortDescription: "DaVinci Resolve 视频剪辑与调色", color: "#233a51", icon: "/assets/keyboard/software-icons/davinci.png", keyboardIcon: "/assets/keyboard/software-icons/davinci.png", keyboardColor: "#233a51" },
   [SkillNames.JS]: {
     id: 1,
     name: "js",
@@ -302,50 +316,79 @@ export type Experience = {
 export const EXPERIENCE: Experience[] = [
   {
     id: 1,
-    periods: [
-      { start: "Oct 2026", end: "Present" },
-      { start: "Apr 2022", end: "Dec 2024" },
-    ],
-    title: "Freelance Full Stack Developer",
-    company: "Self-employed · Remote",
+    periods: [{ start: "2026.04", end: "2026.06" }],
+    title: "新媒体运营",
+    company: "山东启智芯耀智能科技有限公司",
     description: [
-      "Leading the build of an audit, tax and secretarial platform for a Malaysian CA firm.",
-      "Shipped 12+ client projects solo, from the first scoping call to deploy and handover.",
-      "Replaced spreadsheet workflows with dashboards, cutting weekly reporting from 6h to 30m.",
-      "Built admin panels and CMSs so non-technical clients could stop emailing me for edits.",
-      "Ran client infra on Docker, Nginx and Cloudflare at 99.9% uptime with nightly backups.",
+      "选题策划：围绕无人机驾驶培训与医药冷链产品策划系列选题，维护抖音、公众号选题日历，依账号与开学季提前排期并跟进拍摄。",
+      "拍摄剪辑：赴实训场地拍摄飞行演示与样机功能展示视频，剪辑口播与字幕，统一封面与片头包装，保持账号品牌视觉统一。",
+      "私信承接：回复评论区与私信咨询，依课程安排、收费标准与报名流程统一口径解答，登记意向学员线索并交由招生老师跟进。",
+      "数据跟踪：每周统计各账号播放、涨粉与私信咨询数据，对比各选题表现调整内容方向，编成月度运营简报供选题会参考讨论。",
     ],
-    skills: [
-      SkillNames.NEXTJS,
-      SkillNames.REACT,
-      SkillNames.NODEJS,
-      SkillNames.POSTGRES,
-      SkillNames.TAILWIND,
-      SkillNames.DOCKER,
-      SkillNames.CLOUDFLARE,
-    ],
+    skills: [SkillNames.PHOTOSHOP, SkillNames.PREMIERE, SkillNames.JIANYING, SkillNames.POWERPOINT],
   },
   {
     id: 2,
-    periods: [{ start: "Dec 2024", end: "Oct 2026" }],
-    title: "Full Stack Developer",
-    company: "OmniNexus Sdn Bhd · Kuala Lumpur",
+    periods: [{ start: "2026.01", end: "2026.03" }],
+    title: "平面设计师",
+    company: "嘉峪关传美文化传播有限公司",
     description: [
-      "Built an in-browser image editor from scratch and cancelled a $6k/year SaaS plan.",
-      "Scaled the AI job pipeline to 3k+ tasks a day, with retries keeping failures under 1%.",
-      "Cut image load times by 45% with resized variants, AVIF and smarter CDN caching.",
-      "Rewrote slow database queries, taking key dashboards from 4s to under 600ms.",
-      "Shipped 30+ features end-to-end and set up CI with preview deploys for every PR.",
+      "线下物料设计：承担门店门头、展板、易拉宝及宣传册等线下物料设计，与客户确认尺寸材质与风格后出初稿，依反馈调整至三轮定稿，核对出血与色彩模式后交印刷厂，跟踪成品上墙效果并记录偏差。",
+      "效果图定制：登记客户行业、招牌位置与既往风格偏好，依客户特征出两版效果图供比选，整理客户反馈归档。",
+      "行业趋势跟踪：跟踪广告设计流行风格与喷绘材料工艺变化，收集优秀案例建立素材库，试用新版软件功能并融入方案。",
     ],
-    skills: [
-      SkillNames.NEXTJS,
-      SkillNames.TS,
-      SkillNames.REACT,
-      SkillNames.NODEJS,
-      SkillNames.MONGODB,
-      SkillNames.DOCKER,
-      SkillNames.GCP,
+    skills: [SkillNames.PHOTOSHOP, SkillNames.POWERPOINT],
+  },
+  {
+    id: 3,
+    periods: [{ start: "2025.05", end: "2025.12" }],
+    title: "市场助理",
+    company: "嘉峪关传美文化传播有限公司",
+    description: [
+      "开盘活动执行：参与锦洲·锦悦营销开盘活动策划，排布接待动线、签到动线与物料点位，对接主持、摄影及礼仪人员完成排场。",
+      "现场调度与流控：处理音响突发状况，活动后统计到访数据并整理客户报告。",
+      "素材整理筛选：接收各项目拍摄素材，依据导向与机位建立文件夹、粗筛废片、抖动及重复片，标注可用素材交后期剪辑。",
+      "商务拓展：整理活动线索案例与服务清单，随主笔拜访房企、商户及机关单位洽谈宣传合作，登记意向并维护跟进台账。",
     ],
+    skills: [SkillNames.PHOTOSHOP, SkillNames.PREMIERE, SkillNames.JIANYING],
+  },
+  {
+    id: 4,
+    periods: [{ start: "2025.01", end: "2025.03" }],
+    title: "人事专员",
+    company: "大连明科自动化设备有限公司",
+    description: [
+      "岗位招聘：在招聘平台发布电气与软件开发岗位，依据专业及项目经验筛选简历，电话邀约并对接负责人面试，登记招聘台账。",
+      "入职职手续：配合办理入职离职手续，核对学历及身份证明材料，协助签订劳动合同，登记账号权限与物品交接，更新花名册。",
+      "考勤统计：统计员工考勤与项目驻场出勤工时，依项目逐月汇集团队及员工工时，汇总数据供薪酬核算与研发费用归集使用。",
+    ],
+    skills: [SkillNames.WORD, SkillNames.EXCEL],
+  },
+  {
+    id: 5,
+    periods: [{ start: "2024.07", end: "2024.09" }],
+    title: "行政专员/助理",
+    company: "嘉峪关市文学艺术界联合会",
+    description: [
+      "活动会务：参与书法展与文艺演出等活动筹备，起草通知、议程与邀请函，对接展厅场地并跟进布置，核对作品标签与展签位置。",
+      "活动当天登记嘉宾签到并引导就座，活动后整理影像资料并撰写总结。",
+      "档案管理：登记各文艺家协会会员信息，收发协会报送的活动申报与作品材料，建立会员电子台账，按年度整理入会审批表。",
+      "公文撰写：起草工作简报与活动总结，挑选活动照片并配文说明，编稿发布至单位公众号，按公文格式校核后交办公室归档。",
+    ],
+    skills: [SkillNames.WORD, SkillNames.POWERPOINT],
+  },
+  {
+    id: 6,
+    periods: [{ start: "2024.01", end: "2024.02" }],
+    title: "视觉设计助理",
+    company: "嘉峪关市融媒体中心",
+    description: [
+      "海报制作：依照时政选题制作海报与题图，逐字核对姓名职务、日期及引用原文，采用台标规范色板，经审核修改后交付发布。",
+      "视频包装：为新闻视频包装字幕条与角标，剪辑片头动画，遵循栏目字体与转场规范，为电视、抖音、公众号导出适配版本。",
+      "公众号排版：排版图文并处理题图裁切与正文配图压缩，设置标题层级与行距样式，发布前预览各机型显示效果并校对错别字。",
+      "素材管理：整理海报与字幕模板，登记字体版权及授权期限，依照主题分类归档源文件与成片版本，供各栏目编辑随时取用。",
+    ],
+    skills: [SkillNames.PHOTOSHOP, SkillNames.PREMIERE, SkillNames.JIANYING, SkillNames.POWERPOINT],
   },
 ];
 
@@ -365,3 +408,4 @@ export const themeDisclaimers = {
     "Dark mode on! Finally, someone who understands true sophistication.",
   ],
 };
+

@@ -11,7 +11,7 @@ import {
 import { usePreloader } from "../preloader";
 import { BlurIn, BoxReveal } from "../reveal-animations";
 import ScrollDownIcon from "../scroll-down-icon";
-import { SiGithub, SiLinkedin, SiX } from "react-icons/si";
+import { SiBilibili, SiTiktok, SiWechat } from "react-icons/si";
 import { config } from "@/data/config";
 
 import SectionWrapper from "../ui/section-wrapper";
@@ -89,13 +89,7 @@ const HeroSection = () => {
               </Blur>
             </div>
             <div className="mt-8 flex flex-col gap-3 w-fit">
-              <Link
-                href={
-                  "https://drive.google.com/file/d/1MTSsUA8V7Po2AsNXT8kZ5sLOpzC8l7qm/view?usp=sharing"
-                }
-                target="_blank"
-                className="flex-1"
-              >
+              <Link href="/blogs" className="flex-1">
                 <Box animate={!isLoading} delay={2}>
                   <Button className="flex items-center gap-2 w-full">
                     <File size={24} />
@@ -111,7 +105,7 @@ const HeroSection = () => {
                         variant={"outline"}
                         className="block w-full overflow-hidden"
                       >
-                        Hire Me
+                        聘请我
                       </Button>
                     </Link>
                   </TooltipTrigger>
@@ -120,30 +114,30 @@ const HeroSection = () => {
                   </TooltipContent>
                 </Tooltip>
                 <div className="flex items-center h-full gap-2">
+                  <Tooltip delayDuration={300}>
+                    <TooltipTrigger asChild>
+                      <Button variant="outline" aria-label="微信">
+                        <SiWechat size={24} />
+                      </Button>
+                    </TooltipTrigger>
+                    <TooltipContent>微信号：{config.social.wechat}</TooltipContent>
+                  </Tooltip>
                   <Link
-                    href={config.social.twitter}
-                    target="_blank"
-                  >
-                    <Button variant={"outline"}>
-                      <SiX size={24} />
-                    </Button>
-                  </Link>
-                  <Link
-                    href={config.social.github}
-                    target="_blank"
-                    className="cursor-can-hover"
-                  >
-                    <Button variant={"outline"}>
-                      <SiGithub size={24} />
-                    </Button>
-                  </Link>
-                  <Link
-                    href={config.social.linkedin}
+                    href={config.social.bilibili}
                     target="_blank"
                     className="cursor-can-hover"
                   >
-                    <Button variant={"outline"}>
-                      <SiLinkedin size={24} />
+                    <Button variant="outline" aria-label="哔哩哔哩">
+                      <SiBilibili size={24} />
+                    </Button>
+                  </Link>
+                  <Link
+                    href={config.social.douyin}
+                    target="_blank"
+                    className="cursor-can-hover"
+                  >
+                    <Button variant="outline" aria-label="抖音">
+                      <SiTiktok size={24} />
                     </Button>
                   </Link>
                 </div>

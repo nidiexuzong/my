@@ -107,8 +107,8 @@ const ExperienceCard = ({
             </ol>
           </div>
         </CardHeader>
-        <CardContent className="space-y-6">
-          <ul className="list-disc list-outside ml-4 space-y-2 text-base text-muted-foreground leading-relaxed">
+        <CardContent className="space-y-4">
+          <ul className="list-disc list-outside ml-4 space-y-1 text-sm text-muted-foreground leading-relaxed">
             {experience.description.map((point, i) => (
               <li key={i}>{point}</li>
             ))}
